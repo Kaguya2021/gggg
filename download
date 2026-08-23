@@ -1,0 +1,41 @@
+# Виртуальное окружение
+.venv/
+venv/
+env/
+
+# Секреты — НИКОГДА не коммитить
+.env
+.env.*
+!config.example
+
+# Временные файлы бота и история
+tmp/
+data/
+*.part
+*.ytdl
+*.mp4
+*.mkv
+*.webm
+*.m4a
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Логи
+*.log
+
+# IDE / ОС
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Replit
+.replit_history
+.upm/
+.config/

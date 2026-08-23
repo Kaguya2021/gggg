@@ -1,0 +1,24 @@
+run = "python main.py"
+entrypoint = "main.py"
+modules = ["python-3.11"]
+
+hidden = [".venv", "__pycache__", "tmp", "data"]
+
+[nix]
+channel = "stable-24_05"
+
+[env]
+PYTHONUNBUFFERED = "1"
+TEMP_DIR = "./tmp"
+HISTORY_FILE = "./data/history.json"
+
+[packager]
+language = "python3"
+
+[packager.features]
+packageSearch = true
+guessImports = false
+
+[deployment]
+run = ["python", "main.py"]
+deploymentTarget = "background"
